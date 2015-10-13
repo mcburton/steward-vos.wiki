@@ -68,10 +68,11 @@ The tabular data structure is useful for working with the links, like iterating 
 - **Notes**  - extra notes and commentary about the link
 
 examples:
+```
 "General Humanities Resources / Texas Cultural & Arts Network", "Homepage","http://www.arts.state.tx.us/","(Texas Commission on the Arts)"
 “General Humanities Resources / Major Web Sites Relevant To General Humanities / Bureau of Labor Statistics / Occupational Outlook Handbook”, “Homepage”, “http://www.bls.gov/oco/“, “(detailed description of what various jobs involve and forecasts for employment opportunities through 2005)”
 …
-
+```
 
 This table is only one of many representations of VoS. The reason for focusing on the model is by stabilizing the data into a more generic format it becomes possible to generate new representations of the site that are easier to maintain.
 
