@@ -62,15 +62,14 @@ From the web scrap I propose to generate simple, flat, tabular structure using s
 The tabular data structure is useful for working with the links, like iterating over the list and finding the link in the Internet Archive. However, the hierarchical structure isn't necessarily best expressed as a flat table, but but there are ways of overloading particular fields in the tabular structure to capture the taxonomy as well.
 
 **Columns:**
-- **headings** - The headings hierarchy will have to be expressed as a concatenated string. For example, "Level 1 / Level 2 / Level 3" will be the format within the taxonomy column.
-- **title** - the text content of the link
+- **headings** - The headings hierarchy will have to be expressed as a concatenated string. For example, "Level 1 /// Level 2 /// Level 3" will be the format within the taxonomy column.
 - **URL** - the actual URL itself
-- **Notes**  - extra notes and commentary about the link
+- **Text**  - Link text and extra commentary around the link
 
 examples:
 ```
-"General Humanities Resources / Texas Cultural & Arts Network", "Homepage","http://www.arts.state.tx.us/","(Texas Commission on the Arts)"
-“General Humanities Resources / Major Web Sites Relevant To General Humanities / Bureau of Labor Statistics / Occupational Outlook Handbook”, “Homepage”, “http://www.bls.gov/oco/“, “(detailed description of what various jobs involve and forecasts for employment opportunities through 2005)”
+"General Humanities Resources///Texas Cultural & Arts Network", "Homepage","http://www.arts.state.tx.us/","(Texas Commission on the Arts)"
+“General Humanities Resources///Major Web Sites Relevant To General Humanities///Bureau of Labor Statistics///Occupational Outlook Handbook”, “Homepage”, “http://www.bls.gov/oco/“, “(detailed description of what various jobs involve and forecasts for employment opportunities through 2005)”
 …
 ```
 
