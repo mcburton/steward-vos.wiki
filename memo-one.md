@@ -99,7 +99,7 @@ My immediate goal is to get the website located at http://vos.ucsb.edu/ transfor
   
 * The next step is generating a static site from the CSV data and see if this static site (and workflow) is a strategy everyone wants to pursue.
   
-* The final step is point the the VoS links on the live site into archives as a way to deal with the many dead or dying links on the live site.
+* The final step is point the VoS links on the live site into archives as a way to deal with the many dead or dying links on the live site.
   
   ​
 
